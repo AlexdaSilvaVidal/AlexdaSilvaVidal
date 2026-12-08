@@ -22,8 +22,10 @@ Formado em Análise e Desenvolvimento de Sistemas, busco sempre me manter no cam
 ---
 
 ## 📊 Estatísticas do GitHub
-![Estatísticas](./profile/stats.svg)
-![Linguagens mais usadas](./profile/top-langs.svg)
+<p>
+  <img src="./profile/stats.svg" height="170" alt="Estatísticas do GitHub" />
+  <img src="./profile/top-langs.svg" height="170" alt="Linguagens mais usadas" />
+</p>
 
 ---
 
