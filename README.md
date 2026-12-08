@@ -25,6 +25,7 @@ Formado em Análise e Desenvolvimento de Sistemas, busco sempre me manter no cam
 <p>
   <img src="./profile/stats.svg" height="170" alt="Estatísticas do GitHub" />
   <img src="./profile/top-langs.svg" height="170" alt="Linguagens mais usadas" />
+  <img src="https://streak-stats.demolab.com?user=AlexdaSilvaVidal&theme=tokyonight&locale=pt_BR" height="170" alt="Sequência de contribuições" />
 </p>
 
 ---
